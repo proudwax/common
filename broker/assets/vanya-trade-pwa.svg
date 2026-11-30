@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="vanya trade">
+  <style>
+    @media (prefers-color-scheme: dark) {
+      .check-start { stop-color: #3aa981; }
+      .tile { fill: #333; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="split" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="74" y2="0">
+      <stop offset=".5" stop-color="#008764" class="check-start"/>
+      <stop offset=".5" stop-color="#4ac99b"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#f6f6f6" class="tile"/>
+  <path fill="url(#split)" transform="translate(13.6 17.8) scale(1.2)" d="M8 42q-3-9 7-10l18 17q19-24 41-35 5-2 2 3Q53 35 37 60q-5 7-11 1Z"/>
+</svg>
