@@ -2,11 +2,33 @@
   "id": "./",
   "name": "vanya trade",
   "short_name": "vanya trade",
+  "lang": "ru",
+  "description": "Торговые идеи, сделки и управление брокерскими заявками.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "theme_color": "#ffffff",
   "background_color": "#ffffff",
+  "color_scheme_dark": {
+    "theme_color": "#222222",
+    "background_color": "#222222"
+  },
+  "screenshots": [
+    {
+      "src": "assets/vanya-trade-install-mobile.png",
+      "sizes": "500x850",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Экран входа в vanya trade на телефоне"
+    },
+    {
+      "src": "assets/vanya-trade-install-desktop.png",
+      "sizes": "1280x800",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "Экран входа в vanya trade на компьютере"
+    }
+  ],
   "icons": [
     {
       "src": "assets/vanya-trade-pwa-192.png",
