@@ -7,12 +7,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
-  "color_scheme_dark": {
-    "theme_color": "#222222",
-    "background_color": "#222222"
-  },
+  "theme_color": "#f6f6f6",
+  "background_color": "#f6f6f6",
   "screenshots": [
     {
       "src": "assets/vanya-trade-install-mobile.png",
