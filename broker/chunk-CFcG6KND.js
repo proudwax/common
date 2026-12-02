@@ -1,0 +1,1 @@
+import{Cn as Gt,Hn as Kw,Li as g_,Mi as fm,Ra as pn,Un as L,hr as St,wn as H}from"./main-OKMUMXP5.js";var r=15e3;function d(f,i){return St(r,r).pipe(pn(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(Kw(r),H(({success:t,data:e})=>t===!1?null:e?.[i]),Gt(()=>L(null)))),g_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};

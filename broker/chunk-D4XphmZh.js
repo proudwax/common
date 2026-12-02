@@ -1,1 +1,0 @@
-import{$i as U,Ga as gn,Ri as O,Xr as Cb,ca as Wb,jo as ut,qi as Qh,za as ea}from"./main-N62SBDJ7.js";var r=15e3;function d(f,i){return ut(r,r).pipe(ea(void 0),Qh(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(Cb(r),U(({success:t,data:e})=>t===!1?null:e?.[i]),gn(()=>O(null)))),Wb((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
