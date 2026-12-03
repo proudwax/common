@@ -1,0 +1,1 @@
+import{Hi as fn,Ti as bt,Vi as fm,Xa as qw,dn as B,in as $t,or as L,xa as l_}from"./main-6W5L6XYM.js";var r=15e3;function d(f,i){return bt(r,r).pipe(fn(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(qw(r),B(({success:t,data:e})=>t===!1?null:e?.[i]),$t(()=>L(null)))),l_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};

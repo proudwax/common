@@ -1,1 +1,0 @@
-import{Hi as fn,Ti as bt,Un as Ht,Vi as fm,Ya as qw,ir as L,un as B,ya as l_}from"./main-B2VRUG3B.js";var r=15e3;function d(f,i){return bt(r,r).pipe(fn(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(qw(r),B(({success:t,data:e})=>t===!1?null:e?.[i]),Ht(()=>L(null)))),l_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
