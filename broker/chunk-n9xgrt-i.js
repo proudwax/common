@@ -1,1 +1,0 @@
-import{Gi as fn,Gn as Ht,Si as bt,Vn as Gw,Wi as fm,do as u_,nr as L,pn as B}from"./main-YJOSM4I5.js";var r=15e3;function d(f,i){return bt(r,r).pipe(fn(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(Gw(r),B(({success:t,data:e})=>t===!1?null:e?.[i]),Ht(()=>L(null)))),u_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
