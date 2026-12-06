@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="32 32 416 416">
-  <rect x="32" y="32" width="416" height="416" rx="96" fill="#526ed3"/>
+  <defs>
+    <linearGradient id="table-background" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8098ec"/>
+      <stop offset="44%" stop-color="#526ed3"/>
+    </linearGradient>
+  </defs>
+  <rect x="32" y="32" width="416" height="416" rx="96" fill="url(#table-background)"/>
   <g fill="#fff">
     <rect x="170" y="170" width="140" height="140" rx="46"/>
     <circle cx="140" cy="211" r="16"/>
