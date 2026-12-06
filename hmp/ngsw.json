@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796577245222,
+  "timestamp": 1796578797298,
   "index": "/common/hmp/index.html",
   "assetGroups": [
     {
@@ -13,7 +13,7 @@
       "urls": [
         "/common/hmp/favicon.ico",
         "/common/hmp/index.html",
-        "/common/hmp/main-W6YX52YG.js",
+        "/common/hmp/main-34GVLCK5.js",
         "/common/hmp/manifest.webmanifest",
         "/common/hmp/polyfills-4CM4QRSW.js",
         "/common/hmp/styles-WY3EASIJ.css"
@@ -41,6 +41,7 @@
         "/common/hmp/assets/icons/icon-maskable-512x512.png",
         "/common/hmp/assets/screenshots/calculator-mobile.png",
         "/common/hmp/assets/screenshots/comparison-desktop.png",
+        "/common/hmp/assets/share-qr.png",
         "/common/hmp/assets/taiga-ui/icons/a-arrow-down-filled.svg",
         "/common/hmp/assets/taiga-ui/icons/a-arrow-down.svg",
         "/common/hmp/assets/taiga-ui/icons/a-arrow-up-filled.svg",
@@ -4652,6 +4653,7 @@
     "/common/hmp/assets/icons/icon-maskable-512x512.png": "565966fcf4cd20821ba027057618672f2d6e7121",
     "/common/hmp/assets/screenshots/calculator-mobile.png": "803905f1da1f7914179f8b9148d589f4c25200a9",
     "/common/hmp/assets/screenshots/comparison-desktop.png": "6f00a8c712ff6b89f4816acf5fa548d229eae044",
+    "/common/hmp/assets/share-qr.png": "d6d00226e71d87a7dd35eeb02cd9c008350caa70",
     "/common/hmp/assets/taiga-ui/icons/a-arrow-down-filled.svg": "ee43d83d65c7cd5c39991b2bba5de7bdc02a9053",
     "/common/hmp/assets/taiga-ui/icons/a-arrow-down.svg": "9b1c0a790f527e412124237d7ba2f251c124fa32",
     "/common/hmp/assets/taiga-ui/icons/a-arrow-up-filled.svg": "180240628ed31055f2181f90ecec2c93308e6b79",
@@ -9245,9 +9247,9 @@
     "/common/hmp/assets/taiga-ui/icons/zoom-out-filled.svg": "7ef06e0d3d5df51926ccb1598088084f7186a086",
     "/common/hmp/assets/taiga-ui/icons/zoom-out.svg": "a7edcb934a2816461310fda6a008512e205da0c8",
     "/common/hmp/favicon.ico": "f7ca01b634c63742ee79f8aaeda20ad09273e3f4",
-    "/common/hmp/index.html": "006b2e504f09ba45984c6390e1e4c5ae75512ff5",
-    "/common/hmp/main-W6YX52YG.js": "d128cf4570bcf105af54d07d62b1c3e0f90710ef",
-    "/common/hmp/manifest.webmanifest": "b046d9c5f4087fdb5c291b14a50261e5db17adbb",
+    "/common/hmp/index.html": "4d03bf8d9b5857d3c08d7932a48e24c52eb975cc",
+    "/common/hmp/main-34GVLCK5.js": "69426175a5ef97c6d74f552ad9c6144abd00a836",
+    "/common/hmp/manifest.webmanifest": "93a6df131760875623c65eb58f7f747d5f4488e5",
     "/common/hmp/polyfills-4CM4QRSW.js": "8c10435a1401739e991e3aeda135cec3ee808ee2",
     "/common/hmp/styles-WY3EASIJ.css": "fb4f6918de9d01527e50c89aa5eea91037053ed1"
   },
