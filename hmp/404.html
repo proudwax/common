@@ -26,6 +26,17 @@
 
     #startup-loader + app-root {
       visibility: hidden;
+      opacity: 0;
+    }
+
+    #startup-loader.is-leaving {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    #startup-loader.is-leaving + app-root {
+      visibility: visible;
+      opacity: 1;
     }
 
     .startup-loader__dots {
@@ -41,6 +52,11 @@
     }
 
     @media (prefers-reduced-motion: no-preference) {
+      #startup-loader,
+      #startup-loader + app-root {
+        transition: opacity 220ms ease-in-out;
+      }
+
       .startup-loader__dots span {
         animation: startup-pulse 1.2s ease-in-out infinite;
       }
@@ -77,7 +93,7 @@
     </span>
     <span>Загружаем приложение…</span>
   </div>
-  <app-root></app-root>
+  <app-root inert=""></app-root>
   <noscript>Please enable JavaScript to continue using this application.</noscript>
   <script>
     requestAnimationFrame(() => {
@@ -89,5 +105,5 @@
       });
     });
   </script>
-<script src="polyfills-4CM4QRSW.js" type="module"></script><script src="main-XDNTZKZG.js" type="module"></script></body>
+<script src="polyfills-4CM4QRSW.js" type="module"></script><script src="main-PC2WDH6Q.js" type="module"></script></body>
 </html>
