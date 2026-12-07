@@ -1,1 +1,0 @@
-import{Fo as xw,Gn as L,Hi as fn,Ua as p_,Vi as fm,Wr as Xe,an as $t,un as B}from"./main-NFX4FVUK.js";var r=15e3;function d(f,i){return Xe(r,r).pipe(fn(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(xw(r),B(({success:t,data:e})=>t===!1?null:e?.[i]),$t(()=>L(null)))),p_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
