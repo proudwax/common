@@ -1,0 +1,1 @@
+import{Gi as fn,Ka as p_,Ro as xw,Wi as fm,dn as B,on as $t,qn as L,qr as Xe}from"./main-PL3WTPFQ.js";var r=15e3;function d(f,i){return Xe(r,r).pipe(fn(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(xw(r),B(({success:t,data:e})=>t===!1?null:e?.[i]),$t(()=>L(null)))),p_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
