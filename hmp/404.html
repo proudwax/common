@@ -4,12 +4,53 @@
   <meta charset="utf-8">
   <title>HowMuchPer</title>
   <base href="/common/hmp/">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0, viewport-fit=cover">
+  <meta name="theme-color" content="#fff">
+  <script>
+    (() => {
+      let theme;
+      try {
+        // Keep the storage key and schema version in sync with hmp-state.ts.
+        const saved = window.localStorage.getItem('hmp.state');
+        const state = saved === null ? null : JSON.parse(saved);
+        if (state?.schemaVersion === 1) {
+          theme = state.settings?.theme;
+        }
+      } catch {
+        // Use the system theme if storage is unavailable or malformed.
+      }
+
+      const systemDark = window.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false;
+      const dark = theme === 'dark' || (theme !== 'light' && systemDark);
+      document.documentElement.dataset.hmpTheme = dark ? 'dark' : 'light';
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#222' : '#fff';
+    })();
+  </script>
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="manifest.webmanifest">
-  <meta name="theme-color" content="#526ED3">
   <style>
+    :root {
+      --hmp-page-background: #fff;
+      --hmp-loader-text: #242424;
+      color-scheme: light;
+      background-color: var(--hmp-page-background);
+    }
+
+    :root[data-hmp-theme='dark'] {
+      --hmp-page-background: #222;
+      --hmp-loader-text: #fff;
+      color-scheme: dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-hmp-theme]) {
+        --hmp-page-background: #222;
+        --hmp-loader-text: #fff;
+        color-scheme: dark;
+      }
+    }
+
     #startup-loader {
       position: fixed;
       inset: 0;
@@ -18,8 +59,8 @@
       place-content: center;
       justify-items: center;
       gap: 12px;
-      background: #fff;
-      color: #242424;
+      background: var(--hmp-page-background);
+      color: var(--hmp-loader-text);
       font: 1rem/1.5 system-ui, sans-serif;
       text-align: center;
     }
@@ -82,7 +123,7 @@
     }
   </style>
   <noscript><style>#startup-loader { display: none; }</style></noscript>
-<link rel="stylesheet" href="styles-WY3EASIJ.css"></head>
+<link rel="stylesheet" href="styles-3STEBAJL.css"></head>
 <body>
   <div id="startup-loader" role="status">
     <img src="assets/icons/icon-72x72.png" width="72" height="72" alt="">
@@ -105,5 +146,5 @@
       });
     });
   </script>
-<script src="polyfills-4CM4QRSW.js" type="module"></script><script src="main-PC2WDH6Q.js" type="module"></script></body>
+<script src="polyfills-4CM4QRSW.js" type="module"></script><script src="main-UOFW5DIV.js" type="module"></script></body>
 </html>
