@@ -1,0 +1,1 @@
+function s(e){if(e?.success===!1)throw new Error(e.message);return e?.data}export{s as t};

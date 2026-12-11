@@ -1,0 +1,1 @@
+import{Gi as fm,Ki as fn,Kn as L,On as Gt,Pr as Vw,Rn as Je,dn as B,ia as h_}from"./main-7AV5FYEJ.js";var r=15e3;function d(f,i){return Je(r,r).pipe(fn(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(Vw(r),B(({success:t,data:e})=>t===!1?null:e?.[i]),Gt(()=>L(null)))),h_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
