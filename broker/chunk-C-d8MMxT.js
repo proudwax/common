@@ -1,0 +1,1 @@
+import{Dn as Gt,Gi as fm,Ki as fn,Kn as L,Nr as Vw,ia as h_,un as B,zn as Je}from"./main-D4BARMZX.js";var r=15e3;function d(f,i){return Je(r,r).pipe(fn(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(Vw(r),B(({success:t,data:e})=>t===!1?null:e?.[i]),Gt(()=>L(null)))),h_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
