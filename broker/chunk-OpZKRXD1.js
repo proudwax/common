@@ -1,0 +1,1 @@
+import{Na as ln,Un as Je,Va as m_,Xi as fm,Yn as L,jn as Gt,ln as B,mn as Bw}from"./main-UAOPESLM.js";var r=15e3;function d(f,i){return Je(r,r).pipe(ln(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(Bw(r),B(({success:t,data:e})=>t===!1?null:e?.[i]),Gt(()=>L(null)))),m_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
