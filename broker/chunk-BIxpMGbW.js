@@ -1,0 +1,1 @@
+import{La as kI,fa as h}from"./main-GZNUA7EO.js";function o(){return h(kI)}function c(){return h(kI)}export{o as n,c as t};
