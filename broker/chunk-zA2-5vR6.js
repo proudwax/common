@@ -1,0 +1,1 @@
+import{La as kI,fa as h}from"./main-6JVW2667.js";function o(){return h(kI)}function c(){return h(kI)}export{o as n,c as t};
