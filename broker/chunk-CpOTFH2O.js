@@ -1,1 +1,0 @@
-import{Vn as Gt,aa as fm,ao as p_,er as Je,lr as L,pn as B,qr as Uw,za as ln}from"./main-6JVW2667.js";var r=15e3;function d(f,i){return Je(r,r).pipe(ln(void 0),fm(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(Uw(r),B(({success:t,data:e})=>t===!1?null:e?.[i]),Gt(()=>L(null)))),p_((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
