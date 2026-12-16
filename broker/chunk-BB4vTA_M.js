@@ -1,1 +1,0 @@
-import{Aa as rC,Fn as Nn,Vn as Oe,ca as mo,gr as TC,ht as Ap,oi as _o,un as J}from"./main-7ZGF57BB.js";var r=15e3;function d(f,i){return Oe(r,r).pipe(Nn(void 0),Ap(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(rC(r),J(({success:t,data:e})=>t===!1?null:e?.[i]),_o(()=>mo(null)))),TC((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
