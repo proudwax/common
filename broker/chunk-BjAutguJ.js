@@ -1,0 +1,1 @@
+import{Cn as MC,Ln as Oe,Nn as Np,_o as yo,_r as UE,fo as xn,ui as bo,un as J}from"./main-GMO4FRVJ.js";var r=15e3;function d(f,i){return Oe(r,r).pipe(xn(void 0),Np(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(UE(r),J(({success:t,data:e})=>t===!1?null:e?.[i]),bo(()=>yo(null)))),MC((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
