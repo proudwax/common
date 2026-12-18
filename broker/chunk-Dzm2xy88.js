@@ -1,1 +1,0 @@
-import{Bt as BC,Fn as J,Gi as eC,No as xn,gr as Oe,ti as Vp,wo,xo as vo}from"./main-7ZUDSSR5.js";var r=15e3;function d(f,i){return Oe(r,r).pipe(xn(void 0),Vp(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(eC(r),J(({success:t,data:e})=>t===!1?null:e?.[i]),wo(()=>vo(null)))),BC((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
