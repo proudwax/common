@@ -1,0 +1,1 @@
+import{ja as m}from"./main-HP2Y6PH2.js";function t(o,r){return{minimumFractionDigits:o,maximumFractionDigits:r}}var c=new m(`Broker number formats`,{providedIn:`root`,factory:()=>({money:t(2,2),compactMoney:t(0,2),percent:t(2,2),compactPercent:t(0,2),quantity:t(0,8),targetQuantity:t(0,2),unitAmount:t(0,8),price:t(0,8)})});export{c as t};
