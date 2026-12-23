@@ -1,1 +1,0 @@
-import{An as J,Io as yo,Jn as Lp,Mn as JE,Rt as An,dr as Oe,qr as VC,zi as bo}from"./main-DUZDFNRS.js";var r=15e3;function d(f,i){return Oe(r,r).pipe(An(void 0),Lp(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(JE(r),J(({success:t,data:e})=>t===!1?null:e?.[i]),bo(()=>yo(null)))),VC((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
