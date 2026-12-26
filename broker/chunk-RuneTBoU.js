@@ -1,0 +1,1 @@
+import{Bi as bI,Ht as Bo,Ji as ch,Jn as Ln,Oa as jC,ja as je,mr as Oo,oa as ee}from"./main-D3NTDG6S.js";var r=15e3;function d(f,i){return je(r,r).pipe(Ln(void 0),ch(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(jC(r),ee(({success:t,data:e})=>t===!1?null:e?.[i]),Bo(()=>Oo(null)))),bI((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
