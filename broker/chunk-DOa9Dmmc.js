@@ -1,0 +1,1 @@
+import{Gt as BC,Ha as je,Tr as Oo,Yo as wI,ar as Ln,ha as ee,qt as Bo,ta as ch}from"./main-2PK56NB7.js";var r=15e3;function d(f,i){return je(r,r).pipe(Ln(void 0),ch(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(BC(r),ee(({success:t,data:e})=>t===!1?null:e?.[i]),Bo(()=>Oo(null)))),wI((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
