@@ -1,1 +1,0 @@
-import{Ca as jC,Da as je,Ht as Bo,Li as bI,Pi as ah,_r as Oo,ta as ee,vr as Pn}from"./main-RM4PJQUV.js";var r=15e3;function d(f,i){return je(r,r).pipe(Pn(void 0),ah(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(jC(r),ee(({success:t,data:e})=>t===!1?null:e?.[i]),Bo(()=>Oo(null)))),bI((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};

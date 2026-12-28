@@ -1,0 +1,1 @@
+import{Fa as jC,Ra as je,Yt as Bo,pa as ee,qi as bI,ta as ch,tr as Ln,xr as Oo}from"./main-PCJNAQ2T.js";var r=15e3;function d(f,i){return je(r,r).pipe(Ln(void 0),ch(()=>f.postInstrumentsLastClosePriceByIds({body:{ids:[i]}}).pipe(jC(r),ee(({success:t,data:e})=>t===!1?null:e?.[i]),Bo(()=>Oo(null)))),bI((t,e)=>({price:e??t.price,failed:e===null}),{failed:!1}))}export{d as t};
