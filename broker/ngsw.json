@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798470547286,
+  "timestamp": 1798491517711,
   "index": "/common/broker/index.html",
   "assetGroups": [
     {
@@ -128,12 +128,12 @@
     "/common/broker/assets/vanya-trade-install-mobile.png": "cd3b9c218cf365d532d9a5de3d54f09adb5a55c1",
     "/common/broker/assets/vanya-trade-logo-dark.svg": "6962658fe88adb1ee9e7fe4337b02c3effd8dd4e",
     "/common/broker/assets/vanya-trade-logo.svg": "f695ef0497ce13c04a307009a9d24f799972ffb5",
-    "/common/broker/assets/vanya-trade-pwa-180.png": "1603df1638cbce630aff3cf8101929728c2a697b",
-    "/common/broker/assets/vanya-trade-pwa-192.png": "b6c62eb8ef9f74081926af0d75a4e52184f3b04d",
-    "/common/broker/assets/vanya-trade-pwa-512.png": "fba9f86b95b575f5980b78506f566f0515e679bd",
-    "/common/broker/assets/vanya-trade-pwa-maskable-192.png": "282086c9422f4677c08d6e0f41d8b2421b1f32e0",
-    "/common/broker/assets/vanya-trade-pwa-maskable-512.png": "9852b3103bf26f58f91602bd772fd7b12195e947",
-    "/common/broker/assets/vanya-trade-pwa.svg": "995bd496208668553df76c4c444545adc38e39c6",
+    "/common/broker/assets/vanya-trade-pwa-180.png": "db4b25ca60b8d272105c659e25dae476aac56709",
+    "/common/broker/assets/vanya-trade-pwa-192.png": "2c17a63b9e3ba52e97cac6e2f3be5c0b6d3d39fc",
+    "/common/broker/assets/vanya-trade-pwa-512.png": "85cecb60cb79413aba185e61e3d908d8cf3ae632",
+    "/common/broker/assets/vanya-trade-pwa-maskable-192.png": "729cf69b0081c9318e9c99686382168dd3defa4d",
+    "/common/broker/assets/vanya-trade-pwa-maskable-512.png": "e3a7efc4210b9fcf76135046fb1f3a26abd898bc",
+    "/common/broker/assets/vanya-trade-pwa.svg": "07947a8128a716ea04b06d0c2ad6afe9b4984ab7",
     "/common/broker/chunk-2t-MolWe.js": "0c9c3db7ff6ab7eaf070ed9c08150d90c85dc818",
     "/common/broker/chunk-5Z1yCg8T.js": "f75a58e57646f7fdaee05b94cfeb8354d106c807",
     "/common/broker/chunk-6wAjr4Mq.js": "b7caa15df3a74012f596c949b3bda9f45eb5ef78",
