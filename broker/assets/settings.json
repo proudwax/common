@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "test": "https://api-dev.grintrade.com",
+    "production": "https://api.grintrade.com"
+  },
+  "defaultServer": "test",
+  "version": 1777871512
+}
